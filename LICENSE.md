@@ -1,4 +1,4 @@
-#  
+#  Experience rivals like never before with rivals Script hidden, the #1 Script. Includes aimbot and teleport for unbeatable performance.
 
 
 
